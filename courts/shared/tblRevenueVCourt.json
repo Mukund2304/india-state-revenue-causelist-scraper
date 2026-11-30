@@ -1,0 +1,28 @@
+[{
+  "iid": 1,
+  "vCourtName": "Lucknow",
+  "Active": 1
+},
+{
+  "iid": 2,
+  "vCourtName": "Rajasthan",
+  "Active": 1
+},
+{
+  "iid": 3,
+  "vCourtName": "MadhyaPradesh",
+  "vCourtVal": "REMP",
+  "Active": 1
+},
+{
+  "iid": 4,
+  "vCourtName": "Haryana",
+  "vCourtVal": "REHR",
+  "Active": 1
+},
+{
+  "iid": 5,
+  "vCourtName": "Jammu & Kashmir",
+  "vCourtVal": "REJK",
+  "Active": 1
+}]

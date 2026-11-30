@@ -1,0 +1,3024 @@
+[{
+  "vDistrict": 28,
+  "vCourtName": "SDM Chhachhrauli",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "SDM Radaur",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT Partap Nagar",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "Tehsildar Radaur",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "SDM Bilaspur",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "SDM Jagadhri",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "DDPO YNR",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "CTM YNR",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "DRO Yamuna nagar",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT Saraswati Nagar",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT SADHAURA",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT Chhachhrauli",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "Tehsildar Chhachhrauli",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT Jagadhri",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "Tehsildar Jagadhri",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT Bilaspur",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "Tehsildar Bilaspur",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "NT RADAUR",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 28,
+  "vCourtName": "DC, YamunaNagar",
+  "vDistrictName": "YAMUNANAGAR",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib Tehsildar Khanpur Kalan",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Municipal Commissioner, Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "CTM Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib Tehsildar Khanpur",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Additional Deputy Commissioner, Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib Tehsildar Rai",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib-Tehsildar, Ganaur",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Tehsildar, Ganaur",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib-Tehsildar, Kharkhoda",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Tehsildar, Kharkhoda",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib Tehsildar, Gohana",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Tehsildar, Gohana",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Sub-Divisional Officer (C), Gohana",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "District Development & Panchayat Officer, Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Sub-Divisional Officer (C) Kharkhoda",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Sub Division Officer (C), Ganaur",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "District Revenue Officer, Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Naib Tehsildar Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "Tehsildar Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "SDM Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 33,
+  "vCourtName": "DC, Sonipat",
+  "vDistrictName": "SONIPAT",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Addl. Deputy Commissioner Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Tehsildar Kalanwali",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "SDO(C) Kalanwali, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "DDPO Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib Tehsildar Dabwali",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib Tehsildar Ellenabad",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib tehsildar Rania",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib Tehsildar Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib Tehsildar Goriwala",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib Tehsildar Kalanwali, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Naib Tehsildar NChopta, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Tehsildar Rania, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Tehsildar Ellenabad, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Tehsildar, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "SDO(C) Ellenabad, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "SDO(C) Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "CTM Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "Tehsildar Dabwali, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "SDO(C) Dabwali, Sirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "DRO SIRSA",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 41,
+  "vCourtName": "dcsirsa",
+  "vDistrictName": "SIRSA",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Naib Tehsildar Lakhan Majra",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "SO Consolidation",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Admin Branch",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Panchayat Branch",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "SDM Sampla",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Commissioner Rohtak Div",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Tehsildar Kalanaur",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Tehsildar Sampla",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Naib Tehsildar Sampla",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Naib Tehsildar  Kalanaur",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Naib Tehsildar Meham",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Tehsildar Meham",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Naib Tehsildar Rohtak",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Tehsildar Rohtak",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "SDM Meham",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "SDM Rohtak",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "District Revenue Officer Rohtak",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "DC, Rohtak",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 34,
+  "vCourtName": "Commissioner, Rohtak",
+  "vDistrictName": "ROHTAK",
+  "vCourtCode": 1
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "ADC, Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Palhawas",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "DDPO, Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "DRO Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Manethi",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Nahar",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Dahina",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Dharuhera",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Kosli",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Tehsildar Kosli",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Bawal",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Tehsildar Bawal",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Naib Tehsildar Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "Tehsildar Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "SDM Bawal",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "SDM (C) Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "City Magistrate",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "District Revenue Officer",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "SDM, Kosli, Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 36,
+  "vCourtName": "DC, Rewari",
+  "vDistrictName": "REWARI",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "SDM Israna",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Tehsildar Madlauda",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Dy CEO Zila Parishad Panipat",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Naib Tehsildar Bapoli",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "NT Samalkha",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Naib Tehsildar, Israna",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Naib Tehsildar, Panipat",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "SDM Samalkha",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Naib Tehsildar Madlauda",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Tehsildar Bapoli",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Tehsildar Israna",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Tehsildar Samalkha",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "DRO Panipat",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "City Magistrate",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "Tehsildar Panipat",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "SDM Panipat",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 32,
+  "vCourtName": "DC, Panipat",
+  "vDistrictName": "PANIPAT",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "tehsildar raipurrani",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 29
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "adc",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 28
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "tehisldar panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 27
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "tehsil kalaka",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 26
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "naib teh raipurani",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 25
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "naib teh barwala",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 24
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "naib tehisal pinjore",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 23
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "naib teh kalka",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "nahib teh pkl",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "sdm kalka",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "sdm pkl",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "dro",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "test",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "testassitant",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Naib Tehsildar Morni",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Naib Tehsildar Raipurrani",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Naib Tehsildar Barwala",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Naib Tehsildar Kalka",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Naib Tehsildar Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Tehsildar Kalka",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Tehsildar Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "DDPO Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "CTM Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "DRO Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "SDM Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "Sub Divisional Magistrate",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "SDM Kalka",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 529,
+  "vCourtName": "DC, Panchkula",
+  "vDistrictName": "PANCHKULA",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Naib Tehsildar",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "ADC, Palwal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Naib Tehsildar, Hathin",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "district revenue officer",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Naib Tehsildar, Palwal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Naib Tehsildar, Hassanpur",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Naib Tehsildar, Hodal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "SDM, Hodal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Tehsildar, Hathin",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Tehsildar, Hodal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "Tehsildar, Palwal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "SDM, Hathin",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "sdm palwal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 558,
+  "vCourtName": "DC, Palwal",
+  "vDistrictName": "PALWAL",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Naib Tehsildar Indri",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Naib Tehsildar Nuh",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Kanwar lal",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Vikram, IAS",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "SDM Tauru",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "SDM(c) Punhana",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Naib Tehsildar Nagina",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Tehsildar Punhana",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Naib Tehsildar Ferozepur Jhirka",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Tehsildar Ferozepur Jhirka",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Tehsildar Tauru",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Naib Tehsildar Nagina",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "sdmfpj",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "Tehsildar Nuh",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "City Magistrate Nuh",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "SDM NUH",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "DRO NUH",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 559,
+  "vCourtName": "DC, Mewat",
+  "vDistrictName": "MEWAT",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "SDM, Nagal Choudhary",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 23
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Naib Tehsildar,Satnali",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "satnali",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "SDM,Kanina",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Tehsildar,N/Ch",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Tehsildar, Ateli",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Tehsildar kanina",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "TEHSILDAR",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "SDM",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Naib Tehsildar, N/Ch",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Naib Tehsildar, Ateli",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Naib Tehsildar, Kanina",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Naib Tehsildar, M/garh",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Tehsildar, M/garh",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "SDM, M/Garh",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "SDM, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Naib Tehsildar, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "Tehsildar, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "DRO, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "DDPO, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "CTM, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 37,
+  "vCourtName": "DC, Narnaul",
+  "vDistrictName": "MAHENDRAGARH",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "SDM Ladwa",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Tehsildar Ladwa",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "District Revenue Officer, Kurukshetra",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "naib Tehsildar Ladwa",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Naib Tehsildar Thanesar",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Tehsildar Thanesar",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "SDM, Shahbad",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Naib Tehsildar Ismailabad",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "DDPO Kurukshetra",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "SDM Thanesar",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "SDM Pehowa",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Naib Tehsildar Babain",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Naib Tehsildar Shahbad",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Tehsildar Shahbad",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "CTM Kurukshetra",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Naib Tehsildar, Pehowa",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "Tehsildar Pehowa",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 29,
+  "vCourtName": "DC, Kurukshetra",
+  "vDistrictName": "KURUKSHETRA",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "SDM Nilokheri",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 24
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "ADC Karnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 23
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "City Magistrate",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "SDM Gharaunda",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "DROKarnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Development Assistant",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Naib Tehsildar,Gharaunda",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Naib Tehsildar,Nilokheri",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Naib Tehsildar,Indri",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Naib Tehsildar,Karnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Naib Tehsildar,Nigdhu",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Naib Tehsildar,Ballah",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Niab Tehsildar Nissing",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Tehsildar Nilokheri",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Tehsildar Gharaunda",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Tehsildar Indri",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "SDM indri",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "SDM Assandh",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Tehsildar Karnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Tehsildar Assandh",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "SDM Karnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "sdm",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "DC, Karnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 31,
+  "vCourtName": "Commissioner,Karnal",
+  "vDistrictName": "KARNAL",
+  "vCourtCode": 1
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "ADC, Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "DDPO, Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Pundri",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "SDM Kalayat",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Guhla",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Tehsildar, Kalayat",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Distt. Revenue Officer",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "CTM, Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "SDM, Guhla",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Tehsildar, Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Tehsildar, Pundri",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Rajound",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Siwan",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Kalayat",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Tehsildar Guhla",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "SDM Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "Naib Tehsildar, Dhand",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 30,
+  "vCourtName": "DC, Kaithal",
+  "vDistrictName": "KAITHAL",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Arbitrator cum  DC Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "ADC, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Tehsildar Uchana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "SDM Uchana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "DRO Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "CTM Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar Julana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Tehsildar Julana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar Alewa",
+  "vDistrictName": "JIND",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "SDM Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "SDM Safidon",
+  "vDistrictName": "JIND",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar, Uchana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Tehsildar, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar, Narwana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Tehsildar, Narwana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "SDM , Narwana",
+  "vDistrictName": "JIND",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar, Safidon, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Tehsildar, Safidon, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "Naib Tehsildar, Pillukhera, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 39,
+  "vCourtName": "DC, Jind",
+  "vDistrictName": "JIND",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Naib Tehsildar Badli",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Tehsildar Badli",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "SDM Badli",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Tehsildar Matanhail",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Tehsildar Jhajjar",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Tehsildar Bahadurgarh",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Tehsildar Berri",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "SDM Jhajjar",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "SDM Bahadurgarh",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "SDM Beri",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Naib Tehsildar Salhawas",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Naib Tehsildar Matanhail",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Naib Tehsildar Jhajjar",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Naib Tehsildar Bahadurgarh",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "Naib Tehsildar Beri",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "DRO Jhajjar",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "City Magistrate,Jhajjar",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 528,
+  "vCourtName": "DC, Jhajjar",
+  "vDistrictName": "JHAJJAR",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "ADC Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 28
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "TEHSILDAR BASS",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 27
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "NAIB TEHSILDAR KHERI JALAB",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 26
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Tehsildar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 25
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib Tehsildar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 24
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "SDM Narnaund",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 23
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "DDPO, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Balsamand, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Bass, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Narnaund, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Uklana, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Adampur",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Barwala, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib-Tehsildar, Hansi, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Tehsildar, Narnaund, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Tehsildar, Adampur, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Tehsildar, Barwala, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Tehsildar, Hansi, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "DDPO, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "SDM, BARWALA, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "SDM HANSI, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Naib Tehsildar Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Tehsildar Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "SDM, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Distrcit Revenue Officer Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "City Magistrate Hisar - Revenue 47-A",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "DC, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 40,
+  "vCourtName": "Commissioner, Hisar",
+  "vDistrictName": "HISAR",
+  "vCourtCode": 1
+},
+{
+  "vDistrict": 562,
+  "vCourtName": "DC, Hansi",
+  "vDistrictName": "Hansi",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Sub Divisional Magistrate Badshahpur",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Tehsildar Wazirabad",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Badshahpur",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Kadipur",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Harsuru",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Wazirabad",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "SDM Pataudi",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "DRO Gurgaon",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "SDM North",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Farrukhnagar",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Tehsildar Farrukhnagar",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Sohna",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Tehsildar Sohna",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Manesar",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Tehsildar Manesar",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Pataudi",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Tehsildar Pataudi",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "SDM South",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Naib Tehsildar Gurgaon",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Tehsildar Gurgaon",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "DC, Gurgaon",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 35,
+  "vCourtName": "Commissioner, Gurgaon",
+  "vDistrictName": "GURGAON",
+  "vCourtCode": 1
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR Bhattu Kalan",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "DDPO",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "DDPO FATEHABAD",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR TOHANA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR KULLAN",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NTKULAN",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR BHUNA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "TEHSILDAR TOHANA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR JAKHAL",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "SDM TOHANA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR RATIA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "TEHSILDAR RATIA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "SDM RATIA",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR BHATTU KALAN",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "NAIB TEHSILDAR FATEHABAD",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "TEHSILDAR FATEHABAD",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "SDM FATEHABAD",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "Tehsildar Fatehabad",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "DRO FATEHABAD",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 527,
+  "vCourtName": "dcfatehabad",
+  "vDistrictName": "FATEHABAD",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "ADC Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Badkhal",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Ballabgarh",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Dhauj",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "CTM Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Tehsildar Badkhal",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "SDM BADKHAL",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Mohna",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Gaunchi",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Tigaon",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Naib Tehsildar Dayalpur",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "DRO FBD",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Tehsildar Ballabgarh",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "SDM Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Tehsildar Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "SDM Ballabgarh",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "reader to Ld D M",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "DC, Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 25,
+  "vCourtName": "Commissioner, Faridabad",
+  "vDistrictName": "FARIDABAD",
+  "vCourtCode": 1
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "DRO Charkhi Dadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 40
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "DDPO Dadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 39
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "SDM Badhra",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 38
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Consolidation officer Dadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 37
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "sdmdadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 32
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Naib tehsildar badhra",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 29
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "SDM DADRI",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 23
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Naib Tehsildar BondKalan",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Naib Tehsildar Badhra",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "TEHSILDAR BADHRA",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Naib Tehsildar Dadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "TEHSILDAR",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "SDM",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Tehsildardadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "Naib Tehsildar Bondkalan",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 561,
+  "vCourtName": "DC Charkhi Dadri",
+  "vDistrictName": "Charkhi Dadri",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Smt.Neerja Sekhar IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 51
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Rajeev Arora I.A.S",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 50
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Sudhir Rajpal,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 49
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Devender Singh",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 48
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Varinder Singh Kundu",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 47
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Chief Settlement Commissioner, Haryana",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 46
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.P.K Das,IAS & Dr.Mahavir Singh,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 45
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. S.K. Gulati, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 44
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Anand Mohan Sharma,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 43
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh P.K Mahapatra,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 42
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh R.R Jowal I.A.S",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 41
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. Anil Malik, IAs",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 40
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Dr. Abhilaksh Likhi, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 39
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. Shrikant Walgad, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 38
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. Ashok Khemka, I.A.S",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 37
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. A.K. Singh, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 36
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. Anurag Rastogi, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 35
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Smt. Dheera Khandelwal, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 34
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Ankur Gupta ,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 33
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Smt. Neerja Shekhar,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 32
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Hardeep Kumar IAS & Sh.Sh Anil Kumar ,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 31
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Dr.Sumita Misra",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 30
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Anil Kumar,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 29
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Smt,Neelam Kasni,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 28
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Smt,Neelam Kasni,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 27
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.S.S Dhillon,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 26
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.S.S Prasad,IAS & Sh.Devender Singh,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 25
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Dr Avtar Singh,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 24
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh P.Raghavendrarao,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 23
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Ram Niwas ,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Smt.Navraj Sandhu,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.K.K.Khandelwal,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.T.C Gupta,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Hardeep Kumar ,IAS & Dr.Avtar Singh,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Sanjeev Kaushal",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.P.K DAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Dr R.P Chander,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Dr. Mahavir Singh,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Vijai Vardhan,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "FC Dr. Mahavir Singh",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Dhanpat Singh .IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.S.S Prasad,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.S.N Roy,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Y.S Malik,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Roshan Lal,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Amit Jha,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh.Sarban Singh ,IAS & Sh.S.S Parsad ,IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. Sarban Singh, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Demonstration 2",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Demonstration",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 560,
+  "vCourtName": "Sh. Sanjeev Kaushal, IAS",
+  "vDistrictName": "CHANDIGARH (HR)",
+  "vCourtCode": 1
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Consolidation Officer Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 39
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Consolidation Officer Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 38
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "SO Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 36
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "DDPO Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 35
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "CTM Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 34
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Tehsildar Tosham",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 33
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Tehsildar Siwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 31
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Tehsildar Bawani Khera",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 30
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Tehsildar Bawani Khera",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 28
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "SDM Loharu",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 27
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Tehsildar Siwnai",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 26
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Tehsildar Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 25
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "DRO Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 24
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "SDM Siwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 22
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Thesildar Behal",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Tehsildar Behal",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Thesildar Loharu",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Tehsildar Loharu",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Tehsildar",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Naib Tehsildar Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Tehsildar Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "Tehsildar Tosham",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "SDM TOSHAM",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "dcbwn",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "SDM Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 38,
+  "vCourtName": "DC Bhiwani",
+  "vDistrictName": "BHIWANI",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "Tehsildar Ambala Cantt",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 21
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "sdm ambala cantt",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 20
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "DRO AMBALA",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 19
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "naib tehsildar barara",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 18
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "naib tehsildar mullana",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 17
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "naib tehsildar saha",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 16
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "naib tehsildar cantt",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 15
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "naib tehsildar shahzadpur",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 14
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "naib tehsildar N/Garh",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 13
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "sdm naraingarh",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 12
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "tehsilgar",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 11
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "Deputy Commissioner Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 10
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "Naib tehsildar Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 9
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "Tehsildar Barara, Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 8
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "Tehsildar Naraingarh, Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 7
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "tehsildar Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 6
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "SDM Barara, Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 5
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "SDM Naraingarh, Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 4
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "SDM Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 3
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "DC, Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 2
+},
+{
+  "vDistrict": 27,
+  "vCourtName": "Commissioner, Ambala",
+  "vDistrictName": "AMBALA",
+  "vCourtCode": 1
+}]

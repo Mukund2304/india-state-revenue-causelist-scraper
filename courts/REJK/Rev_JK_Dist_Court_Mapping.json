@@ -1,0 +1,5300 @@
+[
+  {
+    "vDistrict": 1511,
+    "vCourtName": "DC COURT ANANTNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 151101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT ANANTNAG PULWAMA KULGAM SHOPIAN",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 151102
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "ADC COURT-1",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 151103
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "ADC COURT-2",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 151104
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "ACR COURT ANANTNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 151105
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "SDM COURT ANANTNAG ACR",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "SDM COURT DOORU",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "SDM COURT PAHALGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "SDM COURT BIJBEHARA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110401
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "SDM COURT KOKERNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110501
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT ANANTNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT MATTAN",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT SHANGUS",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT DOORU",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT SHAHBAD BALLA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT QAZIGUND",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT PAHALGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT SALLAR",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT SRIGUFWARA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT BIJBEHARA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110400101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT SRIGUFWARA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110400201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT KOKERNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "TEHSILDAR COURT LARNOO",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT ANANTNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100100101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB  TEHSILDAR COURT KG RAINA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100100201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT DIALGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100100301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT ACHABAL",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100100401
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB  TEHSILDAR COURT MATTAN",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100200101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT NANIL",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100200201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT SEER HAMDAN",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100200301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT RAMBIRPORA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100200401
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT SHANGUS",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100300101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT CHITTERGUL",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110100300201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT DOORU",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200100101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT HAKURA BADASGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200100201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT SADIWARA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200100301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT LARKIPORA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200100401
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT VERINAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200200101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT NOWGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200200201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT QAMMER",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200200301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB  TEHSILDAR COURT KAPRAN",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200200401
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT YKPORA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200300101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT QAZIGUND",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200300201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT VESSU",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110200300301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT PAHALGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300100101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT AISHMUQAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300100201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT SALLAR",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300200101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT KHIRAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110300300101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT BIJBEHARA",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110400100101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT KANELWAN",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110400100201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT ARWANI",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110400100301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT KHIRAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110400200101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT KOKERNAG",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500100101
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT SAGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500100201
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT AKINGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500100301
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT WANDEWALGAM",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500100401
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT GADOOL",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500100501
+  },
+  {
+    "vDistrict": 1511,
+    "vCourtName": "NAIB TEHSILDAR COURT LARNOO",
+    "vDistrictName": "ANANTNAG",
+    "vCourtCode": 15110500200101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "DC BANDIPORA  COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 151201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "ADC BANDIPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 151203
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "ACR BANDIPORA",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 151204
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "ACR BANDIPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "SDM GUREZ COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "SDM SUMBAL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120301
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSILDAR AJAS COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSILDAR ALOOSA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSLDAR BANDIPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100301
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSILDAR GUREZ COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSILDAR TULAIL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSILDAR HAJIN COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "TEHSILDAR SUMBAL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR AJAS COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100100101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR ASHTANGOO COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100200101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR MALANGAM COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100200201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR ARIN DARDPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100300101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR BANDIPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100300201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR CHITTIBANDAY COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100300301
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR KHAYAR BANDIPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100300401
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR KUDARA BANDIPORA COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120100300501
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR BADWAN GUREZ COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200100101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR BAGTORE GUREZ COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200100201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR CHURWAN GUREZ COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200100301
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR GUREZ COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200100401
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR TULAIL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120200200501
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR GULSHANPORA HAJIN COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300100101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR HAJIN COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300100201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR KOSUMBAGH HAKBARA HAJIN COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300100301
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR MADWAN HAJIN COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300100401
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR NAIDKHAI HAJIN COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300100501
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR NOWGAM SUMBAL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300200101
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR SHADIPORA SUMBAL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300200201
+  },
+  {
+    "vDistrict": 1512,
+    "vCourtName": "NAIB TEHSILDAR SUMBAL COURT",
+    "vDistrictName": "BANDIPORE",
+    "vCourtCode": 15120300200301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "DC COURT BARAMULLA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 151301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "DC COURT",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 151302
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "ADC COURT BARAMULLA JARC COURT",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 151303
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT BARAMULA KUPWARA BANDIPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 151304
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "ACR COURT BARAMULLA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "SDM PATTAN COURT",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "ADC SOPORE",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "SDM TANGMARG COURT",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "SDM URI COURT",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130501
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT BARAMULLA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT BARAMULLA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100102
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT KREERI",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT NARVAW",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT WAGOORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT PATTAN",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT SINGHPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT DANGERPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT DANGIWACHA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT KHOIE",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT ROHAMA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT SOPORE",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300501
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT WATERGAM",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300601
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT ZAINGEER",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300701
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT KAWARHAMA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT KUNZER",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT TANGMARG",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT BONIYAR",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "TEHSIL COURT URI",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT BARAMULLA A",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100100101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT BARAMULLA B",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100100201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT KALANTRA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100200101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT FATEHGRAH",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100300101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT CHANDOOSA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100400101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT KACHWA MUQAM",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100400201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT WAGOORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130100400301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT GOOM AHMADPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200100101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT PALHALLAN",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200100201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT PATTAN",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200100301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT SARIWARPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200100401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT TILGAM",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200100501
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT KHANPETH",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130200200101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT BOTINGOO",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300100101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT DUROO",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300100201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT DANGIWACHA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300200101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT HARDUCHANAM",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300200201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT KHOIE A",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300300101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT PANZULLA GUNDBAL",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300400101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT SANGRAMA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300500101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT SOPORE A",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300500201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT ACHABAL",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300600101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT WATERGAM",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300600201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT SOPORE B",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130300700101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT GOIGAM",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400100101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT CHUKER",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400200101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT HARDUSHOORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400200201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT KUNZAR",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400200301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT WAILOO KRALPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400200401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT CHANDIL",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400300101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT HAJIBAL",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400300201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT HARIWATNOO",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400300301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT KHAIPORA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400300401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT TANGMARG",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130400300501
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT BAGNA NOORKHAH",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500100101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT BIJHAMA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500100201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT BONIYAR",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500100301
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT NOWSHERA",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500100401
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT JULLAH",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500200101
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT PARANPILLAN",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500200201
+  },
+  {
+    "vDistrict": 1513,
+    "vCourtName": "NAIB TEHSILDAR COURT URI",
+    "vDistrictName": "BARAMULLA",
+    "vCourtCode": 15130500200301
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "DC COURT BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 151401
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "ADC BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 151402
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "ACR BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 151403
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "SDM BEERWAH",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "SDM CHADOORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "SDM KHANSAHIB",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "ACR BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR BEERWAH",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140200901
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR NARBAL",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR KHAG",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201401
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR MAGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201501
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR CHADOORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301001
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR CHARISHARIEF",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR B.K PORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301601
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR KHANSAHIB",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401301
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501701
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "TEHSILDAR BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501702
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT BEERWAH",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140200900101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NAIB TEHSILDAR SAIL",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140200900201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT NARBAL",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201200101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NAIB TEHSILDAR KHAG",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201400101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NAIB TEHSILDAR POSHKER",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201400201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT MAGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201500101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT BONMAKHAMA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140201500201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T CHADOORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301000101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T NAGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301000201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T SURAYSAR",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301000301
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T LOOLIPORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301000401
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T CHARISHARIEF",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301100101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T PAKHERPORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301100201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT BK PORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140301600101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T WATERHAIL",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T KRALNEWA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T KITCHWARI",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300301
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T PARNEWA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300401
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T ARIZAL",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300501
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T KHANSAHIB",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300601
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "N.T YARIKAH",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140401300701
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": " NAIB TEHSILDAR BUDGAM",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501700101
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT HUMHAMA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501700201
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT SHOLIPORA",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501700301
+  },
+  {
+    "vDistrict": 1514,
+    "vCourtName": "NT SOIBUGH",
+    "vDistrictName": "BUDGAM",
+    "vCourtCode": 15140501700401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "DC COURT DODA",
+    "vDistrictName": "DODA",
+    "vCourtCode": 150101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "ADC DODA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 150102
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "ACR COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 150103
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT DODA KISHTWAR AND RAMBAN",
+    "vDistrictName": "DODA",
+    "vCourtCode": 150104
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "ADC BHADERWAH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 150105
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "SDM ASSAR COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "SDM GANDOH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "SDM THATHRI COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010501
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR ASSAR COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010100101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR BHADERWAH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR BHALLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR BHAGWAH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR BHARATH-BAGLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR DODA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300301
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR GUNDNA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR KASTIGARH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300501
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR MARMAT COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300601
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR MOHALLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300701
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR GANDOH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR CHILLI PINGAL COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR BHELLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR CHIRALLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR KAHARA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500301
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR PHAGSOO COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "TEHSILDAR THATHRI COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500501
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT ASSAR COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010100100101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT ATHKHAR COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200100101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT BHADERWAH KHAS COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200100201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT BHALRA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200100301
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT CHINTA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200100401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT BHALLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010200200101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT BHAGWAH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300100101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT DESSA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300100201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT BHARATH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300200101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT DALI-KULHAND COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300200201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT DODA KHAS COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300300101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT KALHOTA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300300201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT KHELLANI COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300300301
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT PRANOO COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300300401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT THQ GUNDNA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300400101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT TOPNEEL COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300500101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT THQ MARMAT COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300600101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT MOHALLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010300700101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT CHANGA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT CHILLY PAINE COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT GANDOH COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100301
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT KAHALJUGASSAR COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100401
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT KAKUBHARTI COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100501
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT MANOO COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100601
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT SINOO COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100701
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT TAINTLY COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400100801
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT JAKYAS COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010400200101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT BHELLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500100101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT CHIRALLA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500200101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT HALARAN COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500300101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT KAHARA COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500300201
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT KANDHOTE COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500400101
+  },
+  {
+    "vDistrict": 1501,
+    "vCourtName": "NT THATHRI COURT",
+    "vDistrictName": "DODA",
+    "vCourtCode": 15010500500101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "DC COURT GANDERBAL",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 151501
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "ADC COURT",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 151502
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "DC COURT GANDERBAL",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 151503
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "SUB DIVISION GANDERBAL THROUGH ACR",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "ACR COURT GANDERBAL",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150102
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "SUB DIVISION KANGAN",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150201
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "TEHSILDAR GANDERBAL",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "TEHSILDAR COURT LAR",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100201
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "TEHSILDAR TULLAMULLA",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100301
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "TEHSILDAR WAKURA",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100401
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "TEHSILDAR COURT GUND",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150200101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "TEHSILDAR COURT KANGAN",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150200201
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT GANDERBAL",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100100101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT LAR",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100200101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT MANIGAM",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100200201
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT SAFAPORA",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100200301
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT SHERPATHRI",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100300101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT WAKURA GANDERBAL",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150100400101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT GUND",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150200100101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT KANGAN",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150200200101
+  },
+  {
+    "vDistrict": 1515,
+    "vCourtName": "NT COURT PRANG",
+    "vDistrictName": "GANDERBAL",
+    "vCourtCode": 15150200200201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "FCR  COURT JK",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "JOINT FCR COURT JK",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150202
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "COMMISSIONER SURVEY AND LAND RECORDS COURT JK",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150203
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "CUSTODIAN GENERAL COURT JK",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150204
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "DIVISIONAL COMMISSIONER COURT JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150205
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "ADDITIONAL COMMISSIONER COURT I JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150206
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150207
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "ADDITIONAL COMMISSIONER COURT II JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150208
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "DEPUTY COMMISSIONER JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150209
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "ADC ADM. JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150210
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "ADC LAW AND ORDER JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150211
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "ASSISTANT COMMISSIONER REVENUE JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150212
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "CUSTODIAN EVACUEE PROPERTY JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150213
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "PROVINCIAL REHABILITATION OFFICE",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150215
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "AC NAZOOL JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150216
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSILDAR NAZOOL JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150217
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NAIB TEHSILDAR NAZOOL JAMMU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 150218
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM RS PURA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM AKHNOOR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM MARH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM CHOWKI CHOURA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM  KHOUR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM JAMMU SOUTH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020601
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM JAMMU NORTH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020801
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL SUCHETGARH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020100101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL RS PURA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020102001
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL JOURIAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL MAIRA MANDRIAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "SDM R.S PURA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020202601
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL AKHNOOR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020202603
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL MARH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020303501
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL CHOWKI CHOURA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020400801
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL KHARAH BALLI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501501
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL KHOUR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501601
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL PARGWAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501701
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL BISHNAH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL ARNIA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603601
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL JAMMU SOUTH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603701
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL BAHU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603801
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL MANDAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603901
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL JAMMU NORTH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL BHALWAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL JAMMU KHAS",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL JAMMU WEST",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL DANSAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "TEHSIL NAGOTRA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904501
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT DABLEHAR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020100100101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT CHAKROHI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020100100201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT R.S PURA KHAS",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020102000101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT BADYAL BRAHMANA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020102000201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MARALIAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020102000301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MIRAN SAHIB",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020102000401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT JOURIAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200200101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT DEVIPUR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200200201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT BHALWAL BRAHAMANA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200200301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MAIRA MANDRIAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200400101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT KATHAR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020200400201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT AKHNOOR KHAS",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020202600101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT SOHAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020202600201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MARH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020303500101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT GHOU MANHASAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020303500201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT SHAHZADPUR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020303500301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT JHIRI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020303500401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT GHAR MAJOOR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020400800201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT RAH SALYOTE",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020400800301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT DORI DEGAR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501500101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT KHARAH BALLI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501500201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT KHOUR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501600101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT CHAK MALAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501600201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT GIGRIAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501600301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT SAMWAN",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501600401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT PARGWAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501700101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT RAJPURA PINDI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020501700201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT REHAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603200101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT BISHNAH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603200201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT KHERI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603200401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT ARNIA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603600101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT DIGIANA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603700101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT SATWARI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603700201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT BAHU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603800101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT RAKH BAHU",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603800201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MANDAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020603900101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MUTHI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802100301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MISHRIWALA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802100401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT GHAROTA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802300101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT BHALWAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802300201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT MATHWAR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802300301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT AGORE",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020802300401
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT JAMMU KHAS",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904200101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT SIDHRA BAJALTA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904200201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT SURINSAR",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904200301
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT GOLE",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904300101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT JHAJJAR KOTLI",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904400101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NIABAT JANDRAH",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904400201
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NAIBAT NAGROTA",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904500101
+  },
+  {
+    "vDistrict": 1502,
+    "vCourtName": "NAIBAT KATTAL BATTAL",
+    "vDistrictName": "JAMMU",
+    "vCourtCode": 15020904500501
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "DC COURT KATHUA",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 150301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "ADC KATHUA",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 150302
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "ACR COURT KATHUA",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 150303
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "SDM COURT  BANI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "ADC COURT BASOHLI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "ADC COURT BILLAWAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "SDM COURT HIRANAGAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030401
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT BANI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030100101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT BASOHLI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT MAHANPUR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT BILLAWAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT LOHAI MALHAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT RAMKOT",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT DINGA AMB",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT HIRANAGAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT MARHEEN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT KATHUA",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "TEHSILDAR COURT NAGRI PAROLE",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BACKEN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030100100101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BANI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030100100201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT DUGGAN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030100100301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT LOWANG",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030100100401
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BASOHLI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200100101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BHOOND",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200100201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT DAMBRA",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200200101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT DHAR MAHANPUR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200200201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT MAHANPUR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030200200301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BAGGAN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300100101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BHADDU",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300100201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BILLAWAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300100301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT MANDLI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300100401
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT PARNALLA",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300100501
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT DUGGAIN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300200101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT LOHAI MALHAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300200201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT MACHHEDI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300200301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT GURAH KALYAL",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300300101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT NAGROTA GUJROO",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300300201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT RAMKOT",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030300300301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT DINGA AMB",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400100101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT CHADWAL",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400200101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT HIRANAGAR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400200201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT KOOTAH",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400200301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT SALLAN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400200401
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT SHERPUR",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400200501
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT CHHAN RORIAN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400300101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT KORE PUNNU",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400300201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT MARHEEN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030400300301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT BARNOTI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100101
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT C.NO.5",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100201
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT C.NO.6",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100301
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT C.NO.1 AND 2",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100401
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT G.Q. 3 AND 4",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100501
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT HATLI",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100601
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT KEERIAN",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500100701
+  },
+  {
+    "vDistrict": 1503,
+    "vCourtName": "NAIB TEHSILDAR COURT NAGRI PAROLE",
+    "vDistrictName": "KATHUA",
+    "vCourtCode": 15030500200101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "DC COURT KISHTWAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 150401
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "ADC COURT KISHTWAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 150402
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "ACR OLD COURT KISHTWAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 150403
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "SDM COURT MARWAH",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "SDM COURT CHHATROO",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "SDM COURT PADDAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040302
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "ACR COURT KISHTWAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040401
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT MUGHAL MAIDAN",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT CHHATROO",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT WARWAN",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200501
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT DACHHAN",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200601
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT MARWAH",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200701
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT MARWAH",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200702
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT MACHAIL",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040300401
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT PADDAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040300801
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT BOUNJWAH",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT DRABSHALLA",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT KISHTWAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "TEHSILDAR COURT NAGSENI",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400401
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT MUGHAL MAIDAN COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100100101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT KUCHHAL COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100100201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT SIGDI COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100100301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT DADPETH COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100100401
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT CHHATROO COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100200101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT CHINGAM COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040100200201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT MARWAH COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200500101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT INSHAN COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200500201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT WARWAN COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200500301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT DACHHAN COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200600101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT LOPARA COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040200600201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT MACHAIL COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040300400101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT SOHAL COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040300800101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT ATHOLI COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040300800201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT TIYARI COURT",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040300800301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT NALI",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400100101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT PATNAZI",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400100201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT BALGRAN",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400200101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT KUNTWARA",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400200201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT LASS",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400200301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT SAROOR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400200401
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT CHERZI",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT DOOL",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300201
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT KESHWAN",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300301
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT KAROOL",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300302
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT KISHTWAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300501
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT PAKALAN",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300601
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT PALMAR",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300701
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT TRIGAM",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400300801
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT NAGSENI",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400400101
+  },
+  {
+    "vDistrict": 1504,
+    "vCourtName": "NT COURT PATHAR NAKI",
+    "vDistrictName": "KISHTWAR",
+    "vCourtCode": 15040400400201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": " DEPUTY COMMISSIONER COURT  KULGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 151602
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "ADDITIONAL  DEPUTY COMMISSIONER COURT KULGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 151603
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "ASSISTANT COMMISSIONER REVENUE COURT  KULGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 151604
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "SUB DIVISIONAL MAGISTRATE COURT NOORABAD",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT DEVSAR",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT FRISAL",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT KULGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100301
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT PAHLOO",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100401
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT QAIMOH",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100501
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT YARIPORA",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100601
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "TEHSILDAR COURT DH PORA",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT CHOWGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100100101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT DEVSAR",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100100201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT KILAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100100301
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT LAMMER",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100100401
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT NOWBUGH KUND",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100100501
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT ASHMUJI",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100300101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT BALSOO",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100300201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT KATRASOO",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100300301
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT KULGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100300401
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT MIRHAMA",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100300501
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT CHAMBGUND",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100400101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT PAHLOO",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100400201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT QAIMOH",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100500101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT YARIPORA",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160100600101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT CHIMMER",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100101
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT DH PORA",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100201
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT KB PORA",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100301
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT MANZGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100401
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT NAGAM",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100501
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT QASBA KHULL",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100601
+  },
+  {
+    "vDistrict": 1516,
+    "vCourtName": "NAIB TEHSILDAR COURT TANGMARG",
+    "vDistrictName": "KULGAM",
+    "vCourtCode": 15160200100701
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF DC KUPWARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 151701
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF ADC KUPWARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 151702
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF ADC HANDWARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF SDM KARNAH",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF ACR KUPWARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF SDM LOLAB SOGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170401
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR HANDWARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR LANGATE",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR QALAMABAD",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR QAZIABAD KRALGUND",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100401
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR RAMHALL TARATHPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100501
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR VILLAGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100601
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR ZACHALDARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100701
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR KARNAH",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170200101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR DRUGMULLA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR KERAN",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR KRALPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR KUPWARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300401
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR MACHIL",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300501
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR TREHGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300601
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR LALPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170400101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF TEHSILDAR LOLAB SOGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170400201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR HANDWARA-A",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100100101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR HANDWARA-B",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100100201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KANDI",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100100301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR MAGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100100401
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR LANGATE",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100200101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR QALAMABAD",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100300101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR ASHPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100400101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KRALGUND",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100400201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR TARATHPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100500101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR VILLAGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100600101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR ZACHALDARA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170100700101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR CHAMKOTE",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170200100101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR TADD",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170200100201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR TANGDAR",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170200100301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR DRUGMULLA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300100101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KERAN",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300200101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR DARDPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300300101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KRALPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300300201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR LONE HARIE",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300300301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR PANZGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300300401
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR SHULOORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300300501
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KALAROOCH",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300400101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR AWOORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300400201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR GUSHI",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300400301
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR HALMATPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300400401
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KUPWARA-A",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300400501
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KUPWARA-B",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300400601
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KALAROOSE",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300500101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KAWARI",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300600101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR TREHGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170300600201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR KHURHAMA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170400100101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR LALPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170400100201
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR SOGAM",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170400200101
+  },
+  {
+    "vDistrict": 1517,
+    "vCourtName": "COURT OF NAIB TEHSILDAR TEKIPORA",
+    "vDistrictName": "KUPWARA",
+    "vCourtCode": 15170400200201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "DISTRICT COLLECTOR COURT POONCH",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 150501
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "COMMISSIONER AGRARIAN REFORMS POONCH",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 150502
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "COLLECTOR AGRARIAN REFORMS POONCH",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 150503
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "COLLECTOR AGRARIAN REFORMS MENDHAR",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "COLLECTOR AGRARIAN REFORMS ACR POONCH",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "COLLECTOR AGRARIAN REFORMS SURANKOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050301
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "TEHSILDAR BALAKOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "TEHSILDAR MANKOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "TEHSILDAR COURT MENDHAR",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100301
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "TEHSILDAR HAVELI",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "TEHSILDAR MANDI",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "TEHSILDAR SURANKOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050300101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR BG BALAKOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100100101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR KASBLARI",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100200101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR MANKOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100200201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR BHATA DHURIAN",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100300101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR CHATRAL",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100300201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR HARNI",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100300302
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR MENDHAR",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050100300501
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR BANDICHECHIAN",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200100101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR CHANDAK",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200100201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR DARA DULLIAN",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200100301
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR GULPUR",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200100401
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR HAVELI",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200100501
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR KHANETER",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200100601
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR LORAN",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200200101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR MANDI",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200200201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR SAWJIAN",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050200200301
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR BUFFLIAZ",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050300100101
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR CHANDIMARH",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050300100201
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR LASSANA",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050300100301
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR MARHOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050300100401
+  },
+  {
+    "vDistrict": 1505,
+    "vCourtName": "NAIB TEHSILDAR SAMOTE",
+    "vDistrictName": "POONCH",
+    "vCourtCode": 15050300100501
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "DC COURT PULWAMA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 151801
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF ADDL. DEPUTY COMMISSIONER PULWAMA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 151802
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF COLLECTOR AGRARIAN REFORMS PULWAMA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 151803
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "ADDL. DEPUTY COMMISSIONER AWANTIPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "ADDL. DEPUTY COMMISSIONER TRAL",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180301
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR AWANTIPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180100101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR PAMPORE",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180100201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR KAKAPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR PULWAMA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR RAJPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200301
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR SHAHOORA LITTER",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200401
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR ARIPAL",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180300101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT OF TEHSILDAR TRAL",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180300201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR AWANTIPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180100100101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR NOORPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180100100201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR KHREWA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180100200101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR PAMPORE",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180100200201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR KAKAPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200100101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR LAJOORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200200101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR NEWA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200200201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR PULWAMA-I",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200200301
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR PULWAMA-II",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200200401
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR RAHMOO",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200300101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR RAJPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200300201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR LASSIPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200400101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR LITTER",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200400201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR PALAPORA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180200400301
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR ARIPAL",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180300100101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR LURGAM",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180300100201
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR DADSARA",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180300200101
+  },
+  {
+    "vDistrict": 1518,
+    "vCourtName": "COURT  OF NAIB TEHSILDAR TRAL",
+    "vDistrictName": "PULWAMA",
+    "vCourtCode": 15180300200201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "DC COURT RAJOURI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 150601
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT RAJOURI- POONCH",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 150602
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "ADC COURT RAJOURI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 150603
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "ACR COURT RAJOURI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 150604
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "ADC COURT KALAKOTE",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "ADC COURT KOTRANKA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "ADC COURT NOWSHERA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060401
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "ADC COURT SUNDERBANI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060501
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "SDM COURT THANNA MANDI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060601
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT DARHAL",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT MANJAKOTE",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT RAJOURI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT KALAKOTE",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT TARYATH",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT KHAWAS",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060300101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT KOTRANKA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060300201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT NOWSHERA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT QILA DARHAL",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT BERIPATTAN",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT SIOT",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT SUNDERBANI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "TEHSILDAR COURT THANAMANDI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060600101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT DARHAL",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT UJHAN",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100100201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT GAMBHIR MUGHLAN",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100200101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT MANJAKOTE",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100200201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT CHINGUS",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100300101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT RAJOURI KHASS",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060100300301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT KALAKOTE",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT SIALSUI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200100201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT SOLKI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200100301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT MOUGHLA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200200101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT TARYATH",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060200200201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT NARLA BAMBAL",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060300100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT BUDHAL",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060300200101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT KANDI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060300200201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT PEERI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060300200301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT BHAWANI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT LAMBERI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400100201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT NOWSHERA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400100301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT RAJAL",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400100401
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT LAROKA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060400200101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT KANGRI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT PRAT SIOT",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500200101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT BAMBLIYA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500300101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT SUNDERBANI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500300301
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT THANDAPANI",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060500300401
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT SAAJ",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060600100101
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT SHAHDARA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060600100201
+  },
+  {
+    "vDistrict": 1506,
+    "vCourtName": "NAIB TEHSILDAR COURT THANNA",
+    "vDistrictName": "RAJOURI",
+    "vCourtCode": 15060600100301
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "DEPUTY COMMISSIONER COURT RAMBAN",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 150701
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "ACR COURT RAMBAN",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 150702
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "ADC COURT RAMBAN",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 150703
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "SDM COURT BANIHAL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "SDM COURT GOOL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070301
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "SDM COURT RAMSOO",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070401
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS  COURT BANIHAL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070100101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT KHARI",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070100201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT BATOTE",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT RAJGARH",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT RAMBAN",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200301
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT GOOL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070300101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT UKHARAL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070400101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT RAMSOO",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070400201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT BANIHAL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070100100101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT CHAMALWAS",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070100100201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT TETHAR",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070100100301
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT MAHU MANGIT",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070100200101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT BATOTE",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200100101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT SANASAR",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200100201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT RAJGARH",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200200101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT BALIHOTE",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200300101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT CHANDERKOTE",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200300201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT DHANDRATH",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200300301
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT GANDHRI",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200300401
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT RAMBAN",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070200300501
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT GOOL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070300100101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT GUNDI DHARAM",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070300100201
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT IND",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070300100301
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT SANGALDAN",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070300100401
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT SENABHATI",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070400100101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT RAMSOO",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070400200101
+  },
+  {
+    "vDistrict": 1507,
+    "vCourtName": "NAIB TEHSILDAR EXECUTIVE MAGISTRATE 1ST CLASS COURT NEEL",
+    "vDistrictName": "RAMBAN",
+    "vCourtCode": 15070400200201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "DC COURT REASI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 150801
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "ADC COURT REASI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 150802
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "SDM COURT KATRA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "SDM  COURT MAHORE",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "ACR COURT REASI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080301
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "SDM  COURT THUROO DHARMARI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080401
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT KATRA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080100101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT CHASSANA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT MAHORE",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT BHOMAG",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT POUNI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT REASI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300301
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT THAKRAKOTE",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300401
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT ARNAS",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "TEHSILDAR COURT THUROO",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  KATRA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080100100101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  PANTHAL",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080100100201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT CHANNA SHIKARI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200100101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  CHASSANA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200100201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  SHERGHARI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200100301
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  TULI BANA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200100401
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  BALMATKOTE",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200200101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  GULABGARH",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200200201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  MAHORE",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080200200301
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300100101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  POUNI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300200101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  RANSOO",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300200201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  DERA BABA",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300300101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT REASI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300300201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  SALAL",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300300301
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  JIJ CHAKALHAWALLAN",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300400101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  THAKRAKOTE",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080300400201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  ARNAS",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400100101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  DHANOUR",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400100201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  BUDHAN",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400200101
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  KANTHI",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400200201
+  },
+  {
+    "vDistrict": 1508,
+    "vCourtName": "NAIB TEHSILDAR COURT  THUROO",
+    "vDistrictName": "REASI",
+    "vCourtCode": 15080400200301
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "DC COURT SAMBA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 150901
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "ADC COURT SAMBA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 150902
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "ACR COURT SAMBA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 150903
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "SDM OFFICE GHAGWAL",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "SDM OFFICE SAMBA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "SDM OFFICE VIJAYPUR",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090301
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "TEHSIL OFFICE GHAGWAL",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090100101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "TEHSIL OFFICE RAJPURA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090100201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "TEHSIL OFFICE SAMBA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090200101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "TEHSIL OFFICE BARI BRAHMANA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "TEHSIL OFFICE RAMGARH",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "TEHSIL OFFICE VIJAYPUR",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300301
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE GHAGWAL",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090100100101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE RATTANPUR SURARA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090100100201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE RAJPURA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090100200101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE NUD",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090200100101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE PANGDOUR",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090200100201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE SAMBA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090200100301
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE SARNA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090200100401
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE SUMB",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090200100501
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE BARI BRAHMANA",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300100101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE PURMANDAL",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300100201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE CHAMLIYAL",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300200101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE NANDPUR",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300200201
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE RAMGARH",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300200301
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE GURAH SLATHIAN",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300300101
+  },
+  {
+    "vDistrict": 1509,
+    "vCourtName": "NAIB TEHSILDAR OFFICE VIJAYPUR",
+    "vDistrictName": "SAMBA",
+    "vCourtCode": 15090300300201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "DC COURT SHOPIAN",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 151901
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "ADC COURT",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 151903
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "ACR COURT",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 151904
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "SDM COURT ZAINAPORA",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT KEEGAM",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT KELLER",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT SHOPIAN",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100301
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT BARBUGH IMAM SAHIB",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT CHITRAGAM",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT HERMAN",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200301
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "TEHSILDAR COURT ZAINAPORA",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200401
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT KEEGAM",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100100101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT BERTHIPORA",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100200101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT KELLER",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100200201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT KANJI ULLAR",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100300101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT KAPRIN",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100300201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT SHOPIAN",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100300301
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT TRENZ",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190100300401
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT BARBUGH IMAM SAHIB",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200100101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT CHITRAGAM",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200200101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT TURKWANGAM",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200200201
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT HERMAN",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200300101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT WACHI",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200400101
+  },
+  {
+    "vDistrict": 1519,
+    "vCourtName": "NT COURT ZAINAPORA",
+    "vDistrictName": "SHOPIAN",
+    "vCourtCode": 15190200400201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "DIVISIONAL COMMISSIONER COURT KASHMIR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152001
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "ADDITIONAL COMMISSIONER COURT KASHMIR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152002
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT SRINAGAR BUDGAM AND GANDERBAL",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152003
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "DC COURT SRINAGAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152004
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "ADC REVENUE SRINAGAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152005
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "ADDITIONAL COMMISSIONER KASHMIR II",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152006
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "ADC ADMINISTRATION SRINAGAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152007
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "ASSISTANT COMMISSIONER NAZOOL SGR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152008
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR RECOVERY",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152009
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR HEADQUARTER",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152010
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR NAZOOL",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152011
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "CUSTODIAN EVACUEE PROPERTY KASHMIR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 152012
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "ACR SRINAGAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "SDM EAST",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "SDM WEST",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200301
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR  CHANAPORA NATIPORA",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR EIDGAH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR PANTHACHOWK",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100301
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR SOUTH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100401
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR KHANYAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200200101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR NORTH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200200201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "TEHSILDAR  CENTRAL SHALTENG",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200300101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT NOWGAM",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100100101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT SANATNAGAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100100201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT SAFAKADAL",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100200101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT SOURA",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100200201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT ZADIBAL",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100200301
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT ZOONIMAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100200401
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT KHANMOH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100300101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT CHATTABAL",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100400101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT GOGJIBAGH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100400201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT KOTHIBAGH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100400301
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT RAMBAGH",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200100400401
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT BUCHWARA",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200200100101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT KHANYAR",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200200100201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT HARWAN",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200200200101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT NANDPORA",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200200200201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT BATMALOO",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200300100101
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT HMT",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200300100201
+  },
+  {
+    "vDistrict": 1520,
+    "vCourtName": "NT ZAINAKOTE",
+    "vDistrictName": "SRINAGAR",
+    "vCourtCode": 15200300100301
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "DC COURT UDHAMPUR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 151001
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "ACR COURT",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 151002
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "REGIONAL DIRECTOR S AND LR COURT UDHAMPUR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 151003
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "ADC COURT UDHAMPUR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 151004
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "SDM COURT BASANTGARH",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "SDM COURT  CHENANI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "SDM COURT DUDU",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100301
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "SDM COURT RAMNAGAR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100401
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT BASANTGARH",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT CHENANI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100200101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT LATTI-MAROTHI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100300101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT RAMNAGAR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100400101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT MAJALTA",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT MOUNGRI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT PANCHARI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500301
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "TEHSILDAR COURT UDHAMPUR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500401
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT BASANTGARH",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100100100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT CHENANI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100200100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT SUDHMAHADEV",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100200100201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT DUDU",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100300100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT LATTI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100300100201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT DALSAR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100400100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT GHORDI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100400100201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT KULWANTA",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100400100301
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT RAMNAGAR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100400100401
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT DEOT",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500100101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT MAJALTA",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500100201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT MANSAR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500100301
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT MOUNGRI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500200101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT LANDER",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500300101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT PANCHARI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500300201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT DHRAMTHAL",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500400101
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT JAGANOO",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500400201
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT MALI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500400301
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT ROUN",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500400401
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT TIKRI",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500400501
+  },
+  {
+    "vDistrict": 1510,
+    "vCourtName": "NAIB TEHSILDAR COURT UDHAMPUR",
+    "vDistrictName": "UDHAMPUR",
+    "vCourtCode": 15100500400601
+  }
+]

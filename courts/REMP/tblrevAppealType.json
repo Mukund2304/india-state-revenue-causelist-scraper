@@ -1,0 +1,70 @@
+[{
+  "iid": 1,
+  "vCourt": "REMP",
+  "vAppealType": "अन्य"
+},
+{
+  "iid": 2,
+  "vCourt": "REMP",
+  "vAppealType": "अव.अधि."
+},
+{
+  "iid": 3,
+  "vCourt": "REMP",
+  "vAppealType": "आ.अ."
+},
+{
+  "iid": 4,
+  "vCourt": "REMP",
+  "vAppealType": "खनिज"
+},
+{
+  "iid": 5,
+  "vCourt": "REMP",
+  "vAppealType": "गौं. ख."
+},
+{
+  "iid": 6,
+  "vCourt": "REMP",
+  "vAppealType": "द.अधि."
+},
+{
+  "iid": 7,
+  "vCourt": "REMP",
+  "vAppealType": "भू-रा."
+},
+{
+  "iid": 8,
+  "vCourt": "REMP",
+  "vAppealType": "रा.पु.प."
+},
+{
+  "iid": 9,
+  "vCourt": "REMP",
+  "vAppealType": "लोक न्यास"
+},
+{
+  "iid": 10,
+  "vCourt": "REMP",
+  "vAppealType": "सी.अ."
+},
+{
+  "iid": 11,
+  "vCourt": "REMP",
+  "vAppealType": "सी.अ. अधि."
+},
+{
+  "iid": 12,
+  "vCourt": "REMP",
+  "vAppealType": "स्‍टा.अधि."
+},
+{
+  "iid": 13,
+  "vCourt": "REMP",
+  "vAppealType": "स्टांप अधि"
+},
+{
+  "iid": 14,
+  "vCourt": "REMP",
+  "vAppealType": "स्टांप अधि."
+}]
